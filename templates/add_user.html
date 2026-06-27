@@ -1,0 +1,23 @@
+<!Doctype html>
+<html>
+    <head>
+        <title>new_user</title>
+        <link rel="stylesheet" href="/static/style.css">
+    </head>
+    <body>
+        <div class = "form-container">
+            <h1>Add New User</h1>
+        <form action="/new_user" method = "POST"> 
+            <input type = "number" name = "student_id" placeholder="Student ID" required><br><br>
+            <input type = "text" name = "first_name" placeholder="First Name" required><br><br>  
+            <input type = "text" name = "last_name" placeholder="Last Name" required><br><br>  
+            <button type = "submit">
+                Submit
+            </button>
+        </form>
+        <a href="/index" class="back-button">Back to Home</a>
+        </div>
+    </body>
+</html>
+    
+    
